@@ -2,88 +2,124 @@
 
 <img width="1000" height="250" alt="banner" src="https://github.com/user-attachments/assets/af907ea0-dda0-4e06-8264-bcb95f853fc8" />
 
-<a href="https://github.com/esthertozzo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D9824F&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Front-end+%7C+Full-Stack+Developer;React+%7C+Angular+%7C+TypeScript;UX%2FUI" alt="Software Engineering Student, Front-end e Full-Stack Developer" /></a>
+<a href="https://github.com/esthertozzo">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D9824F&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Front-end+%7C+Full-Stack+Developer;React+%7C+Angular+%7C+TypeScript;Building+solutions+with+technology+%26+creativity" alt="Typing SVG" />
+</a>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=esthertozzo&locale=pt-br&mode=daily&hide_border=true&background=0D1117&ring=D9824F&fire=D4405F&currStreakNum=FFFFFF&sideNums=D9824F&currStreakLabel=D9824F&sideLabels=D9824F&dates=E8C4A0&sideLabels=E8C4A0" width="49%" />
-</p>
+<br/>
 
-</div>
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-D9824F?style=for-the-badge&labelColor=24292F" />
+<img src="https://img.shields.io/badge/Interest-UX%2FUI-D4405F?style=for-the-badge&labelColor=24292F" />
+<img src="https://img.shields.io/badge/University-FIAP-E8C4A0?style=for-the-badge&labelColor=24292F" />
 
+<br/><br/>
 
-<hr/>
-
-<h2 align="center">Sobre mim</h2>
-
-Sou desenvolvedora **Full-Stack** e estudante de **Engenharia de Software** na **FIAP**. O que me move é transformar **problemas reais** em **soluções tecnológicas** simples e acessíveis, pensando em quem vai usar, do código à experiência.
-
-> Tecnologia faz sentido quando facilita a vida das pessoas.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Front--end-React%20%7C%20Angular-D9824F?style=for-the-badge&labelColor=24292F" height="30" alt="Front-end: React e Angular" />
-<img src="https://img.shields.io/badge/Full--Stack-Node.js%20%7C%20Python-D9824F?style=for-the-badge&labelColor=24292F" height="30" alt="Full-Stack: Node.js e Python" />
-<img src="https://img.shields.io/badge/Design-UX%2FUI-D9824F?style=for-the-badge&labelColor=24292F" height="30" alt="Design: UX/UI" />
+<img src="https://streak-stats.demolab.com?user=esthertozzo&locale=pt-br&mode=daily&hide_border=true&background=0D1117&ring=D9824F&fire=D4405F&currStreakNum=FFFFFF&sideNums=D9824F&currStreakLabel=D9824F&sideLabels=E8C4A0&dates=E8C4A0" width="70%" />
 
 </div>
 
-<hr/>
+---
 
-<h2 align="center">Tecnologias</h2>
+<h2 align="center">
+  <span style="color: #D9824F;">Sobre mim</span>
+</h2>
 
-**Front-end**
+Sou estudante de **Engenharia de Software na FIAP** e desenvolvedora **Full-Stack**, com maior afinidade por Front-end e UX/UI.
 
-<img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,tailwind,bootstrap&theme=dark" height="40" alt="Front-end: react,angular,ts,js,html,css,tailwind,bootstrap" />
+Gosto de transformar ideias em soluções tecnológicas, explorando diferentes áreas como desenvolvimento web, inteligência artificial e IoT. Estou sempre em busca de novos desafios, aprendizados e experiências que me ajudem a evoluir como desenvolvedora.
 
-**Back-end**
+> Entre ideias, código e criatividade, construindo soluções que fazem a diferença.
 
-<img src="https://skillicons.dev/icons?i=nodejs,python,fastapi&theme=dark" height="40" alt="Back-end: nodejs,python,fastapi" />
+---
 
-**Banco de dados**
+<h2 align="center">
+  <span style="color: #D9824F;">Tecnologias & Ferramentas</span>
+</h2>
 
-<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="40" alt="Banco de dados: mongodb" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" />
+<h3>Front-end</h3>
 
-**Design**
+<img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,html,css,tailwind,bootstrap&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" height="40" alt="Design: figma,ai,ps" />
+<h3>Back-end</h3>
 
-**Ferramentas**
+<img src="https://skillicons.dev/icons?i=nodejs,python,fastapi&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="40" alt="Ferramentas: git,github" />
+<h3>Banco de dados</h3>
 
+<img src="https://skillicons.dev/icons?i=mongodb,supabase&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" />
 
-<hr/>
+<h3>UI/UX & Design</h3>
+
+<img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" />
+
+<h3>Hardware & IoT</h3>
+
+<img src="https://skillicons.dev/icons?i=arduino,cpp&theme=dark" />
+
+<h3>Ferramentas & Desenvolvimento</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vite,vercel,npm&theme=dark" />
+
+---
 
 <h2 align="center">Projetos em destaque</h2>
 
-### [BeautySCAN](https://github.com/esthertozzo/BeautySCAN) · Mapeamento facial inteligente
-Aplicativo que analisa os traços do rosto com inteligência artificial e recomenda maquiagem e skincare de acordo com cada perfil. Inclui cadastro e login, sugestões personalizadas e comunidade.
+<h3>✦ BeautySCAN | Inteligência Artificial & Beauty Tech</h3>
 
-`Ionic` `Angular` `TypeScript` `MongoDB` `Face API` `Google Gemini`
+Aplicativo de análise facial que utiliza inteligência artificial para oferecer recomendações personalizadas de maquiagem e skincare. Desenvolvido como projeto de conclusão de curso e iniciativa de startup na FIAP, com participação no desenvolvimento Front-end.
 
-### [HAWK](https://github.com/HAWK-GS02) · Global Solution FIAP
-Solução para travessias de pedestres mais acessíveis, pensada para quem precisa de mais tempo para atravessar, como pessoas idosas ou com mobilidade reduzida. Conta com uma [plataforma web](https://hawk-platform.vercel.app) de monitoramento e um [documentário](https://youtu.be/V-KrAMAVZYk).
+**Tecnologias:**
 
-`Python` `FastAPI` `React` `Tailwind CSS` `ESP32` `C++`
+`Ionic` `Angular` `TypeScript` `Node.js` `MongoDB` `Face API` `Google Gemini`
 
-### [RockMachine](https://github.com/RockMachine-platform/rock_machine) · Iniciação científica
-Une tecnologia, música e interação física: tags RFID, lidas por um Arduino em uma estrutura inspirada em uma vitrola, viram uma experiência de criação musical com faixas de bateria, instrumentos e voz. As criações podem ser publicadas em uma playlist. [Conheça o estúdio musical](https://rock-machine.onrender.com/studio).
+[Repositório](https://github.com/esthertozzo/BeautySCAN)
+
+<h3>✦ HAWK | Acessibilidade & IoT</h3>
+
+Solução tecnológica para tornar travessias de pedestres mais acessíveis, considerando pessoas idosas e pessoas com mobilidade reduzida. O projeto integra uma plataforma web de monitoramento a uma solução física baseada em ESP32.
+
+**Tecnologias:**
+
+`React` `Next.js` `Python` `FastAPI` `Tailwind CSS` `ESP32` `C++`
+
+[Repositório](https://github.com/HAWK-GS02) · [Plataforma Web](https://hawk-platform.vercel.app) · [Documentário](https://youtu.be/V-KrAMAVZYk)
+
+<h3>✦ RockMachine | Iniciação Científica & Música</h3>
+
+Projeto de iniciação científica que conecta música e tecnologia por meio de uma interface física com RFID e Arduino. As interações com tags permitem combinar diferentes faixas e criar composições musicais personalizadas.
+
+**Tecnologias:**
 
 `Python` `FastAPI` `Arduino` `RFID` `MongoDB` `Supabase`
 
-<hr/>
+[Repositório](https://github.com/RockMachine-platform/rock_machine) · [Estúdio Musical](https://rock-machine.onrender.com/studio)
 
-<h2 align="center">Contribuições</h2>
+---
+
+<h2 align="center">
+  <span style="color: #D9824F;">GitHub Analytics</span>
+</h2>
 
 <div align="center">
 
-<a href="https://github.com/esthertozzo"><img src="./contribuicoes.svg" width="100%" alt="Gráfico de contribuições de Esther Tozzo no GitHub" /></a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=esthertozzo&show_icons=true&theme=transparent&hide_border=true&title_color=D9824F&icon_color=D4405F&text_color=E8C4A0&locale=pt-br" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esthertozzo&layout=compact&theme=transparent&hide_border=true&title_color=D9824F&text_color=E8C4A0&locale=pt-br" />
+
+<br/><br/>
+
+<a href="https://github.com/esthertozzo">
+<img src="./contribuicoes.svg" width="100%" alt="Gráfico de contribuições de Esther Tozzo no GitHub" />
+</a>
 
 </div>
 
-<hr/>
+---
 
-<h2 align="center">Contato</h2>
+<h2 align="center">
+  <span style="color: #D4405F;">Vamos nos conectar?</span>
+</h2>
 
 <div align="center">
 
