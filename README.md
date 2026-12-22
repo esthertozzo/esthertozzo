@@ -15,9 +15,9 @@
 
 <h2 align="center">Sobre mim</h2>
 
-Sou desenvolvedora **Full-Stack** e estudante de **Engenharia de Software** na **FIAP**, onde atuo com projetos tecnológicos educacionais. Meu foco é o **front-end**, com interesse em **UX/UI**, para criar interfaces claras, bonitas e fáceis de usar.
+Sou desenvolvedora **Full-Stack** e estudante de **Engenharia de Software** na **FIAP**. O que me move é transformar **problemas reais** em **soluções tecnológicas** simples e acessíveis, pensando em quem vai usar, do código à experiência.
 
-> Gosto de unir código e design para transformar ideias em produtos.
+> Tecnologia faz sentido quando facilita a vida das pessoas.
 
 <div align="center">
 
@@ -66,10 +66,10 @@ Solução para travessias de pedestres mais acessíveis, pensada para quem preci
 
 `Python` `FastAPI` `React` `Tailwind CSS` `ESP32` `C++`
 
-### [RockMachine](https://github.com/RockMachine-platform/rock_machine) · Onde cada interação vira música
-As músicas criadas podem ser publicadas em uma playlist pública, ouvidas direto no navegador e compartilhadas por link ou QR Code.
+### [RockMachine](https://github.com/RockMachine-platform/rock_machine) · Iniciação científica
+Une tecnologia, música e interação física: tags RFID, lidas por um Arduino em uma estrutura inspirada em uma vitrola, viram uma experiência de criação musical com faixas de bateria, instrumentos e voz. As criações podem ser publicadas em uma playlist. [Conheça o estúdio musical](https://rock-machine.onrender.com/studio).
 
-`FastAPI` `MongoDB Atlas` `Supabase` `Render`
+`Python` `FastAPI` `Arduino` `RFID` `MongoDB` `Supabase`
 
 <hr/>
 
