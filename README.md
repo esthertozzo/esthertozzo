@@ -93,7 +93,7 @@ Projeto de iniciação científica que conecta música e tecnologia por meio de 
 
 `Python` `FastAPI` `Arduino` `RFID` `MongoDB` `Supabase`
 
-[Repositório](https://github.com/RockMachine-platform/rock_machine) · [Estúdio Musical](https://rock-machine.onrender.com/studio)
+[Repositório](https://github.com/RockMachine-platform/rock_machine/tree/feature-sess%C3%A3o) · [Estúdio Musical](https://rock-machine.onrender.com/studio)
 
 ---
 
